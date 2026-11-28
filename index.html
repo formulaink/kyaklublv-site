@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KYA KLUB Las Vegas | Luxury Events, DJs, Showgirls &amp; Décor</title>
+<meta name="description" content="KYA KLUB Las Vegas creates luxury private and corporate events: world-class DJs, showgirls and performers, custom décor by award-winning designer Cheryl Lowthorp, private luxury venues, private chef, video and livestreams.">
+<meta property="og:title" content="KYA KLUB Las Vegas">
+<meta property="og:description" content="The Art of the Unforgettable. Events, entertainment and experiences in Las Vegas.">
+<meta property="og:image" content="https://www.kyaklublv.com/img/hero-wide.jpg">
+<meta property="og:url" content="https://www.kyaklublv.com/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b0612">
+<link rel="icon" type="image/png" href="img/logo-ka.png">
+<link rel="apple-touch-icon" href="img/logo-ka.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Saira+Condensed:wght@400;500;600&family=Jost:wght@300;400;500&display=swap">
+<style>
+/* Layout: a night-club lookbook. Full-bleed brand imagery, art-deco arch frames in rose-gold hairlines, sections alternate image/text. Single committed dark look. */
+:root{
+  --night:#0b0612;        /* page ground, deep violet-black */
+  --plum:#1a0d26;         /* raised surface */
+  --orchid:#6b1f6f;       /* panel tint from the flyers */
+  --neon:#ff4fd8;         /* magenta neon, used sparingly */
+  --rose:#e8b49a;         /* rose-gold of the monogram */
+  --rose-hi:#f6d6c4;
+  --ink:#f4ebf3;          /* body text */
+  --mute:#b9a6c2;         /* secondary text */
+  --line:rgba(232,180,154,.38);
+  --display:"Cormorant Garamond","Didot","Bodoni 72",Georgia,serif;
+  --label:"Saira Condensed","Arial Narrow","Roboto Condensed",sans-serif;
+  --body:"Jost","Futura","Century Gothic","Helvetica Neue",sans-serif;
+  --gutter:max(16px,env(safe-area-inset-left,0px));
+  --gutter-r:max(16px,env(safe-area-inset-right,0px));
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0}
+[hidden]{display:none!important}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{background:var(--night);color:var(--ink);font-family:var(--body);font-weight:300;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--night)}
+img{display:block;max-width:100%}
+a{color:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--neon);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding-left:var(--gutter);padding-right:var(--gutter-r)}
+
+.eyebrow{font-family:var(--label);font-weight:500;letter-spacing:.32em;text-transform:uppercase;font-size:.82rem;color:var(--rose)}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(2.2rem,5vw,3.6rem);color:var(--rose-hi)}
+h2 em{font-style:italic;color:var(--rose)}
+h3{font-size:1.7rem;color:var(--rose-hi)}
+p{margin:0}
+.lede{color:var(--mute);max-width:60ch}
+
+/* ---------- nav ---------- */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:rgba(11,6,18,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(232,180,154,.16)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:12px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{width:60px;height:auto;filter:drop-shadow(0 0 10px rgba(255,79,216,.25))}
+.brand span{font-family:var(--body);font-weight:500;letter-spacing:.16em;color:var(--rose);font-size:1.05rem;white-space:nowrap}
+.nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0}
+.nav ul a{font-family:var(--label);letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;text-decoration:none;color:var(--mute);transition:color .2s;white-space:nowrap}
+.nav ul a:hover{color:var(--rose-hi)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--label);font-weight:600;letter-spacing:.22em;text-transform:uppercase;font-size:.85rem;text-decoration:none;padding:13px 24px;border-radius:999px;border:1px solid var(--rose);color:var(--night);background:linear-gradient(135deg,var(--rose-hi),var(--rose) 55%,#c98d74);cursor:pointer;transition:box-shadow .25s,transform .25s}
+.btn:hover{box-shadow:0 0 0 4px rgba(255,79,216,.18),0 0 28px rgba(255,79,216,.35);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--rose-hi)}
+.menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:999px;color:var(--rose-hi);font-family:var(--label);letter-spacing:.2em;text-transform:uppercase;font-size:.75rem;padding:9px 14px;cursor:pointer}
+.nav-actions{display:flex;gap:10px;align-items:center}
+.nav .btn{white-space:nowrap}
+@media (max-width:1380px){
+  .menu-btn{display:inline-flex}
+  .nav ul{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;background:var(--night);border-bottom:1px solid var(--line);padding:8px max(16px,env(safe-area-inset-right,0px)) 16px max(16px,env(safe-area-inset-left,0px))}
+  .nav.open ul{display:flex}
+  .nav ul a{display:block;padding:12px 0;font-size:.95rem;border-bottom:1px solid rgba(232,180,154,.1)}
+}
+@media (max-width:880px){.nav .btn{padding:10px 16px;font-size:.75rem}}
+@media (max-width:480px){.nav .nav-actions .btn{display:none}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;background:var(--night)}
+.hero-banner{display:block;width:100%;height:auto}
+.hero-copy{position:relative;z-index:2;text-align:center;display:grid;justify-items:center;gap:22px;padding-block:8px 72px}
+.hero-copy h1{font-size:clamp(2.6rem,6.4vw,4.8rem);color:var(--rose-hi)}
+.tagline{font-family:var(--label);letter-spacing:.38em;text-transform:uppercase;color:var(--rose);font-size:clamp(.78rem,1.6vw,1rem);display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px}
+.tagline i{font-style:normal;color:var(--neon)}
+.hero-copy .lede{text-align:center}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.spark{display:flex;align-items:center;gap:14px;width:min(520px,100%);color:var(--rose)}
+.spark::before,.spark::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--rose))}
+.spark::after{transform:scaleX(-1)}
+.spark b{font-weight:400;font-size:1.1rem;text-shadow:0 0 12px var(--neon)}
+
+/* ---------- pillars ---------- */
+.pillars{border-block:1px solid rgba(232,180,154,.16);background:linear-gradient(180deg,var(--plum),var(--night))}
+.pillars ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr)}
+.pillars li{padding:26px 14px;text-align:center;font-family:var(--label);letter-spacing:.14em;text-transform:uppercase;font-size:.95rem;color:var(--ink);border-left:1px solid rgba(232,180,154,.16)}
+.pillars li:first-child{border-left:0}
+@media (max-width:880px){.pillars ul{grid-template-columns:1fr 1fr}.pillars li{border-left:0;border-bottom:1px solid rgba(232,180,154,.12)}.pillars li:last-child{grid-column:1/-1;border-bottom:0}}
+
+/* ---------- arch frame (signature) ---------- */
+.arch{position:relative;border-radius:999px 999px 18px 18px;padding:10px;border:1px solid var(--line);box-shadow:0 0 0 6px var(--night),0 0 0 7px rgba(232,180,154,.18),0 30px 80px -30px rgba(255,79,216,.45)}
+.arch img{border-radius:999px 999px 10px 10px;width:100%;height:100%;object-fit:cover}
+
+/* ---------- sections ---------- */
+section{padding-block:110px}
+.sec-head{display:grid;gap:16px;margin-bottom:56px;max-width:760px}
+.center{text-align:center;margin-inline:auto;justify-items:center}
+
+/* intro */
+.intro .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:72px;align-items:center}
+.intro .grid>*{min-width:0}
+.intro .photo,.group-shot{margin:0;margin-right:calc((min(1180px,100vw) - 100vw)/2 - var(--gutter-r))}
+@media (max-width:880px){.intro .photo,.group-shot{margin-left:calc(-1*var(--gutter));margin-right:calc(-1*var(--gutter-r))}}
+.intro .photo img{width:100%;height:auto}
+.intro .copy{display:grid;gap:22px}
+.intro .copy .lede{font-size:1.08rem}
+.welcome{font-family:var(--label);font-weight:600;letter-spacing:.3em;text-transform:uppercase;font-size:clamp(1rem,1.8vw,1.25rem);color:var(--neon);text-shadow:0 0 14px rgba(255,79,216,.45)}
+.closing{font-family:var(--display);font-style:italic;font-size:1.45rem;color:var(--rose-hi);line-height:1.35;border-left:1px solid var(--rose);padding-left:20px}
+@media (max-width:880px){.intro .grid{grid-template-columns:1fr;gap:48px}}
+
+/* services */
+.services{background:radial-gradient(ellipse at 50% 0%,rgba(107,31,111,.45),transparent 60%),var(--night)}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(232,180,154,.18);border:1px solid rgba(232,180,154,.18)}
+.svc a{background:var(--night);padding:36px 30px 34px;display:grid;gap:12px;align-content:start;text-decoration:none;transition:background .3s}
+.svc a:hover{background:var(--plum)}
+.svc .tag{font-family:var(--label);letter-spacing:.24em;text-transform:uppercase;font-size:.78rem;color:var(--neon)}
+.svc p{color:var(--mute);font-size:.98rem}
+.svc .more{font-family:var(--label);letter-spacing:.2em;text-transform:uppercase;font-size:.8rem;color:var(--rose);margin-top:6px}
+.svc a.wide{grid-column:span 2;background:linear-gradient(120deg,rgba(107,31,111,.55),var(--night) 70%)}
+@media (max-width:880px){.svc{grid-template-columns:1fr}.svc a.wide{grid-column:auto}}
+
+/* feature rows */
+.feature .row{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.feature .row>*{min-width:0}
+.feature.flip .media{order:2}
+.feature .media{position:relative}
+.feature .copy{display:grid;gap:22px}
+.feature .tall{aspect-ratio:3/4;max-width:460px;width:100%;margin-inline:auto}
+.list{list-style:none;margin:0;padding:0;display:grid;gap:0;border-top:1px solid rgba(232,180,154,.16)}
+.list li{padding:12px 0 12px 30px;border-bottom:1px solid rgba(232,180,154,.16);position:relative;font-size:1rem}
+.list li::before{content:"✦";position:absolute;left:2px;top:12px;color:var(--rose);font-size:.8rem}
+.list.two{grid-template-columns:1fr 1fr;column-gap:28px}
+.inset{position:absolute;right:-28px;bottom:-34px;width:52%;border-radius:14px;border:1px solid var(--line);box-shadow:0 20px 50px rgba(0,0,0,.6)}
+@media (max-width:880px){.feature .row{grid-template-columns:1fr;gap:48px}.feature.flip .media{order:0}.inset{right:0;bottom:-24px;width:46%}.list.two{grid-template-columns:1fr}}
+
+.group-shot img{width:100%;height:auto}
+.performers .inset{right:auto;left:-28px;width:48%}
+@media (max-width:880px){.performers .inset{left:0}}
+.dj-banner{margin:0 0 56px;width:100vw;max-width:none;margin-left:calc(50% - 50vw)}
+.dj-banner img{width:100%;aspect-ratio:12/5;object-fit:cover;object-position:50% 0%}
+.dj-copy{grid-template-columns:1fr 1fr;column-gap:64px;align-items:start}
+.dj-copy .eyebrow,.dj-copy h2{grid-column:1}
+.dj-copy .lede:not(.dj-close){grid-column:1}
+.dj-copy .list{grid-column:2;grid-row:1/span 3}
+.dj-copy .dj-close{grid-column:2}
+@media (max-width:880px){.dj-banner img{aspect-ratio:4/3}.dj-copy{grid-template-columns:1fr}.dj-copy>*{grid-column:1!important;grid-row:auto!important}}
+.performers{background:linear-gradient(180deg,var(--night),var(--plum) 50%,var(--night))}
+
+/* decor */
+.decor-hero{position:relative;width:100vw;max-width:none;margin-left:calc(50% - 50vw)}
+.decor-hero{margin-block:0}
+.decor-hero img{width:100%;aspect-ratio:16/7;object-fit:cover}
+.decor-hero figcaption{position:absolute;left:24px;bottom:20px;font-family:var(--label);letter-spacing:.24em;text-transform:uppercase;font-size:.78rem;color:var(--rose-hi);background:rgba(11,6,18,.7);padding:8px 14px;border-radius:999px}
+.decor-grid{display:grid;grid-template-columns:1fr;gap:28px;margin-top:28px;align-items:stretch}
+.decor-grid>*{min-width:0}
+.decor-grid figure{margin:0;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.decor-grid figure img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.panel{background:linear-gradient(160deg,rgba(107,31,111,.6),rgba(26,13,38,.9));border:1px solid rgba(232,180,154,.24);border-radius:18px;padding:30px;display:grid;gap:16px;align-content:start}
+.decor-grid .panel .list{grid-template-columns:1fr 1fr;column-gap:32px}
+@media (max-width:700px){.decor-grid .panel .list{grid-template-columns:1fr}}
+.designer{display:flex;gap:16px;align-items:center;margin-top:8px}
+.designer .mono{width:56px;height:56px;border-radius:50%;border:1px solid var(--rose);display:grid;place-items:center;font-family:var(--display);font-style:italic;font-size:1.5rem;color:var(--rose-hi);flex:none}
+.designer b{display:block;font-family:var(--display);font-size:1.35rem;font-weight:600;color:var(--rose-hi)}
+.designer span{font-family:var(--label);letter-spacing:.18em;text-transform:uppercase;font-size:.78rem;color:var(--mute)}
+@media (max-width:980px){.decor-grid{grid-template-columns:1fr 1fr}.decor-grid .panel{grid-column:1/-1}}
+@media (max-width:560px){.decor-grid{grid-template-columns:1fr}}
+
+/* venues */
+.venues{padding-bottom:0;background:radial-gradient(ellipse at 20% 20%,rgba(107,31,111,.4),transparent 55%),var(--night)}
+.venue-photo{margin:0}
+.venue-photo img{width:100%;height:auto;display:block}
+
+/* chef */
+.chef{background:radial-gradient(ellipse at 85% 30%,rgba(232,180,154,.14),transparent 55%),var(--night)}
+.chef-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.chef-grid>*{min-width:0}
+.chef-list li{font-size:1.05rem}
+@media (max-width:880px){.chef-grid{grid-template-columns:1fr;gap:40px}}
+
+/* gallery */
+.gallery{background:linear-gradient(180deg,var(--night),var(--plum) 60%,var(--night))}
+.gal{columns:4;column-gap:6px;width:100vw;max-width:none;margin-left:calc(50% - 50vw)}
+.gal figure{margin:0 0 6px;break-inside:avoid;position:relative;overflow:hidden}
+.gal img{width:100%;height:auto;transition:transform .6s ease}
+.gal figure:hover img{transform:scale(1.04)}
+.gal figcaption{position:absolute;left:14px;bottom:12px;font-family:var(--label);letter-spacing:.2em;text-transform:uppercase;font-size:.74rem;color:var(--rose-hi);background:rgba(11,6,18,.72);padding:6px 12px;border-radius:999px}
+@media (max-width:880px){.gal{columns:2}}
+
+/* occasions */
+.occasions{position:relative;padding-block:0}
+.occ-img{position:relative;min-height:560px;display:grid;align-items:end}
+.occ-img>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.occ-img::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--night) 0%,rgba(11,6,18,.1) 30%,rgba(11,6,18,.55) 62%,var(--night) 100%);z-index:1}
+.occ-img .wrap{position:relative;z-index:2;padding-block:120px 70px;width:100%}
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.chips span{font-family:var(--label);letter-spacing:.18em;text-transform:uppercase;font-size:.85rem;padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:rgba(11,6,18,.6);color:var(--ink)}
+
+/* video */
+.video-embed{position:relative;aspect-ratio:16/9;max-width:960px;margin:0 auto;border-radius:20px;overflow:hidden;background:var(--plum);box-shadow:0 30px 80px -30px rgba(255,79,216,.45)}
+.video-embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video{padding-bottom:40px}
+.video-card{position:relative;display:grid;place-items:center;aspect-ratio:16/9;max-width:960px;margin:0 auto;border-radius:20px;overflow:hidden;background:radial-gradient(ellipse at 50% 40%,rgba(255,79,216,.28),transparent 60%),linear-gradient(160deg,var(--orchid),var(--plum) 60%,var(--night));text-decoration:none;box-shadow:0 30px 80px -30px rgba(255,79,216,.45)}
+.video-card img{position:absolute;width:38%;opacity:.35}
+.video-card .play{position:relative;width:96px;height:96px;border-radius:50%;background:var(--rose);box-shadow:0 0 0 10px rgba(232,180,154,.18),0 0 40px rgba(255,79,216,.5);transition:transform .25s}
+.video-card .play::after{content:"";position:absolute;left:38px;top:28px;border-left:30px solid var(--night);border-top:20px solid transparent;border-bottom:20px solid transparent}
+.video-card:hover .play{transform:scale(1.07)}
+.video-label{position:absolute;bottom:22px;font-family:var(--label);letter-spacing:.24em;text-transform:uppercase;font-size:.85rem;color:var(--rose-hi)}
+.video-note{text-align:center;margin-top:14px}
+
+/* quote */
+.quote{text-align:center;padding-block:100px}
+.quote blockquote{margin:0 auto;max-width:900px;font-family:var(--display);font-size:clamp(1.8rem,3.6vw,2.8rem);line-height:1.25;color:var(--rose-hi);text-wrap:balance}
+.quote blockquote em{color:var(--neon);text-shadow:0 0 18px rgba(255,79,216,.55);font-style:italic}
+
+/* about KYA */
+.about-kya{background:radial-gradient(ellipse at 15% 60%,rgba(255,79,216,.18),transparent 55%),var(--night);padding-bottom:110px}
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center;margin-bottom:72px}
+.about-grid>*{min-width:0}
+.kya-cut{margin:0;margin-left:calc((min(1180px,100vw) - 100vw)/2 - var(--gutter))}
+.kya-cut img{width:100%;height:auto;-webkit-mask-image:linear-gradient(180deg,#000 80%,transparent);mask-image:linear-gradient(180deg,#000 80%,transparent)}
+.about-copy{display:grid;gap:18px;color:var(--mute)}
+.about-copy p{max-width:62ch}
+.credits{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.credits li{font-family:var(--label);letter-spacing:.18em;text-transform:uppercase;font-size:.8rem;padding:8px 16px;border-radius:999px;border:1px solid var(--line);color:var(--rose-hi)}
+@media (max-width:880px){.about-grid{grid-template-columns:1fr;gap:36px}.kya-cut{margin-left:calc(-1*var(--gutter));max-width:520px}}
+
+/* contact */
+.contact{background:radial-gradient(ellipse at 20% 100%,rgba(107,31,111,.5),transparent 60%),var(--plum);border-top:1px solid rgba(232,180,154,.16)}
+.contact .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:start}
+.contact .grid>*{min-width:0}
+.contact-info{display:grid;gap:26px}
+.contact-info .monogram{width:240px;height:auto}
+.lines{display:grid;gap:14px;font-size:1.05rem}
+.lines div{display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:baseline;border-bottom:1px solid rgba(232,180,154,.14);padding-bottom:12px}
+.lines dt,.lines .k{font-family:var(--label);letter-spacing:.22em;text-transform:uppercase;font-size:.78rem;color:var(--rose)}
+.lines .v{user-select:all;word-break:break-word}
+form{background:rgba(11,6,18,.7);border:1px solid rgba(232,180,154,.24);border-radius:22px;padding:34px;display:grid;gap:18px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.fgrid>*{min-width:0}
+label{display:grid;gap:7px;font-family:var(--label);letter-spacing:.18em;text-transform:uppercase;font-size:.78rem;color:var(--mute)}
+input,select,textarea{font:inherit;font-family:var(--body);letter-spacing:0;text-transform:none;font-size:1rem;color:var(--ink);background:var(--plum);border:1px solid rgba(232,180,154,.26);border-radius:10px;padding:12px 14px;width:100%}
+textarea{min-height:110px;resize:vertical}
+fieldset{border:0;padding:0;margin:0;display:grid;gap:10px}
+legend{font-family:var(--label);letter-spacing:.18em;text-transform:uppercase;font-size:.78rem;color:var(--mute);margin-bottom:10px}
+.checks{display:flex;flex-wrap:wrap;gap:10px}
+.checks label{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid rgba(232,180,154,.26);border-radius:999px;cursor:pointer;color:var(--ink);letter-spacing:.12em;font-size:.78rem}
+.checks input{width:auto;accent-color:var(--neon);margin:0}
+.checks label:has(input:checked){border-color:var(--neon);background:rgba(255,79,216,.1)}
+.note{font-size:.88rem;color:var(--mute)}
+.sent{color:var(--rose-hi);font-family:var(--display);font-size:1.25rem;font-style:italic}
+@media (max-width:880px){.contact .grid{grid-template-columns:1fr;gap:48px}.fgrid{grid-template-columns:1fr}form{padding:24px}}
+
+footer{padding-block:44px;border-top:1px solid rgba(232,180,154,.14);background:var(--night)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center;font-family:var(--label);letter-spacing:.2em;text-transform:uppercase;font-size:.78rem;color:var(--mute)}
+footer a{text-decoration:none;color:var(--rose)}
+
+
+@keyframes glow{0%,100%{text-shadow:0 0 10px rgba(255,79,216,.25)}50%{text-shadow:0 0 22px rgba(255,79,216,.6)}}
+.hero-copy h1{animation:glow 5s ease-in-out infinite}
+</style>
+</head>
+<body>
+
+
+<nav class="nav" id="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo-ka.png" alt="KYA KLUB KA monogram" width="360" height="283"><span>KYA KLUB</span></a>
+    <ul id="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#dj">DJs</a></li>
+      <li><a href="#performers">Performers</a></li>
+      <li><a href="#decor">Design &amp; Décor</a></li>
+      <li><a href="#venues">Venues</a></li>
+      <li><a href="#chef">Private Chef</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#video">Video</a></li>
+      <li><a href="#about-kya">About KYA</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <a class="btn" href="#contact">Plan your event</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <img class="hero-banner" src="img/hero-wide.jpg" alt="KYA KLUB Las Vegas: a showgirl in red feathers under a glowing art-deco arch, framed by neon palm leaves" width="2000" height="969">
+  <div class="wrap">
+  <div class="hero-copy">
+    <div class="spark"><b>✦</b></div>
+    <h1>The Art of the Unforgettable</h1>
+    <div class="tagline"><span>Events</span><i>•</i><span>Entertainment</span><i>•</i><span>Experiences</span></div>
+    <p class="lede">Las Vegas luxury private event experiences. World-class DJs, award-winning décor and immersive entertainment for private celebrations, iconic venues and unforgettable Las Vegas nights.</p>
+    <div class="cta-row">
+      <a class="btn" href="#contact">Let’s create something unforgettable</a>
+      <a class="btn ghost" href="#services">Explore services</a>
+    </div>
+  </div>
+  </div>
+</header>
+
+<div class="pillars">
+  <div class="wrap">
+    <ul>
+      <li>DJs &amp; Live Entertainment</li>
+      <li>Event Design &amp; Production</li>
+      <li>Brand Activations</li>
+      <li>Private &amp; Corporate Events</li>
+      <li>Luxury Venue Experiences</li>
+    </ul>
+  </div>
+</div>
+
+<section class="intro" id="about">
+  <div class="wrap grid">
+    <div class="copy">
+      <p class="welcome">Welcome to the KYA KLUB</p>
+      <h2>Your vision, <em>staged</em> like a Vegas headliner</h2>
+      <p class="lede">Make your next event unforgettable with premium entertainment, custom décor, lighting and performers from KYA KLUB. Whether you are planning a private celebration, corporate event, gala or luxury reception, choose the services that bring your vision to life.</p>
+      <p class="closing">From one signature element to a fully immersive event, KYA KLUB brings music, design and entertainment together for a night your guests will never forget.</p>
+      <div class="cta-row" style="justify-content:flex-start"><a class="btn ghost" href="#contact">Start your inquiry</a></div>
+    </div>
+    <figure class="photo"><img src="img/dj-kya.jpg" alt="KYA KLUB DJ performing beneath a crystal installation in a violet-lit salon" width="1600" height="1020"></figure>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">What we do</span>
+      <h2>Choose one signature element, <em>or all of them</em></h2>
+    </div>
+    <div class="svc">
+      <a href="#dj"><span class="tag">Music</span><h3>Curated DJ Entertainment</h3><p>Hand-picked DJs who read the room and keep the energy where you want it, from cocktail hour to last call.</p><span class="more">DJ entertainment →</span></a>
+      <a href="#decor"><span class="tag">Design</span><h3>Custom Décor &amp; Event Design</h3><p>Themed installations, florals, tablescapes and lounges by award-winning designer Cheryl Lowthorp.</p><span class="more">Design &amp; décor →</span></a>
+      <a href="#decor"><span class="tag">Production</span><h3>Specialty Lighting &amp; Production</h3><p>Lighting and production that set the mood the second your guests walk in.</p><span class="more">See the look →</span></a>
+      <a href="#performers"><span class="tag">Talent</span><h3>Showgirls, Dancers &amp; Specialty Performers</h3><p>Grand entrances, performance moments or a full evening of hand-selected Las Vegas talent.</p><span class="more">Performers →</span></a>
+      <a href="#chef"><span class="tag">Dining</span><h3>Private Chef</h3><p>A private chef and custom menus for intimate dinners, celebrations and VIP gatherings.</p><span class="more">Private chef →</span></a>
+      <a href="#video"><span class="tag">Media</span><h3>Video, Photos &amp; Livestreams</h3><p>Photo and video coverage of your event, plus livestreams so guests who can’t be there can watch it live.</p><span class="more">Watch →</span></a>
+      <a href="#venues"><span class="tag">Venues</span><h3>Private Luxury Venues</h3><p>Host your event at an exclusive private venue, like the KYA KLUB Oasis with its resort-style pool, spa and lounges.</p><span class="more">See the venue →</span></a>
+      <a href="#contact" class="wide"><span class="tag">The full experience</span><h3>Full Creative Direction</h3><p>Music, design, lighting and performers under one creative vision. Brand activations, corporate events, galas, private celebrations and luxury venue experiences, produced end to end by the KYA KLUB.</p><span class="more">Plan your event →</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="feature dj" id="dj">
+  <div class="wrap">
+    <figure class="dj-banner"><img src="img/dj-silhouette.jpg" alt="Silhouette of a DJ at the decks against warm stage light"></figure>
+    <div class="copy dj-copy">
+      <span class="eyebrow">DJ Entertainment</span>
+      <h2>Music that makes <em>the night</em></h2>
+      <p class="lede">Whether you are planning a private celebration, corporate event, gala or luxury reception, KYA KLUB builds the soundtrack and the atmosphere around it.</p>
+      <ul class="list">
+        <li>Curated DJ entertainment</li>
+        <li>Specialty lighting and production</li>
+        <li>Showgirls, dancers and specialty performers</li>
+        <li>Full creative direction for a complete KYA KLUB experience</li>
+      </ul>
+      <p class="lede dj-close">From one signature element to a fully immersive event, KYA KLUB brings music, atmosphere and entertainment together for a night your guests will never forget.</p>
+    </div>
+  </div>
+</section>
+
+<section class="feature flip performers" id="performers">
+  <div class="wrap row">
+    <div class="media">
+      <figure class="group-shot"><img src="img/showgirls-pool.jpg" alt="KYA KLUB showgirls in blue feather costumes at a poolside private event" width="1206" height="898"></figure>
+    </div>
+    <div class="copy">
+      <span class="eyebrow">Showgirls + Performers</span>
+      <h2>An entrance <em>they’ll talk about</em> for years</h2>
+      <p class="lede">Create an unforgettable entrance, performance moment or full evening of entertainment with hand-selected talent for your event. Available entertainment may include:</p>
+      <ul class="list two">
+        <li>Las Vegas showgirls</li>
+        <li>Dancers and specialty performers</li>
+        <li>Drumline, drummers, percussionists</li>
+        <li>Live musicians, singers, saxophone, violinists</li>
+        <li>Hosts and VIP talent</li>
+        <li>Themed performance experiences</li>
+        <li>Custom entertainment concepts</li>
+      </ul>
+      <p class="lede">Every performance is tailored to the venue, guests, theme and desired level of impact.</p>
+    </div>
+  </div>
+</section>
+
+<section class="decor" id="decor">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Custom Design + Décor</span>
+      <h2>Your event should look as unforgettable <em>as it feels</em></h2>
+      <p class="lede">Award-winning designer Cheryl Lowthorp creates distinctive visual experiences that bring your theme, personality and occasion to life.</p>
+    </div>
+    <figure class="decor-hero">
+      <img src="img/decor-salon.jpg" alt="Styled salon with draped fabric, feather centerpiece, floral arch and gilded mouldings">
+    </figure>
+    <div class="decor-grid">
+      <div class="panel">
+        <span class="eyebrow">Design services may include</span>
+        <ul class="list">
+          <li>Custom event concept and creative direction</li>
+          <li>Décor and themed installations</li>
+          <li>Specialty lighting</li>
+          <li>Florals and tablescapes</li>
+          <li>Lounge design and statement pieces</li>
+          <li>Photo moments and guest-experience details</li>
+          <li>Branded or custom visual elements</li>
+        </ul>
+        <div class="designer"><div class="mono">CL</div><div><b>Cheryl Lowthorp</b><span>Award-winning designer</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="venues" id="venues">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Private Luxury Venues</span>
+      <h2>The KYA KLUB <em>Oasis</em></h2>
+      <p class="lede">Skip the ballroom. Host your celebration at a private, resort-style estate with a glowing pool and spa, poolside cabanas, lounge seating and string lights under the desert sky. Pair the venue with KYA KLUB music, décor, performers and a private chef for a night that feels like your own Vegas resort.</p>
+      <div class="cta-row" style="justify-content:flex-start"><a class="btn" href="#contact">Book a venue tour</a></div>
+    </div>
+  </div>
+  <figure class="venue-photo"><img src="img/oasis-pool.jpg" alt="The KYA KLUB Oasis at night: a lit pool and spa with glowing orbs, red cabanas, string lights and willow trees" width="1600" height="950"></figure>
+</section>
+
+<section class="chef" id="chef">
+  <div class="wrap chef-grid">
+    <div class="sec-head" style="margin:0">
+      <span class="eyebrow">Private Chef</span>
+      <h2>A menu made <em>for your night</em></h2>
+      <p class="lede">Bring a private chef into your celebration. From an intimate dinner to a VIP gathering, the KYA KLUB pairs your event with a chef and a custom menu designed around your guests, your theme and your venue.</p>
+      <div class="cta-row" style="justify-content:flex-start"><a class="btn" href="#contact">Plan your menu</a></div>
+    </div>
+    <ul class="list chef-list">
+      <li>Private chef for intimate dinners and celebrations</li>
+      <li>Custom menus built around your theme</li>
+      <li>Plated dinners, family-style feasts or passed bites</li>
+      <li>Menus for dietary needs and preferences</li>
+      <li>Pairs with décor, tablescapes and entertainment for one seamless evening</li>
+    </ul>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">From recent events</span>
+      <h2>Gatsby glam, <em>Vegas style</em></h2>
+      <p class="lede">Crystal curtains, gold and silver balloons, mirror balls and champagne carts: one themed set, styled from the backdrop to the last detail, with photo moments your guests will post all night.</p>
+    </div>
+    <div class="gal">
+      <figure class="w2 h2"><img src="img/gatsby-1.jpg" alt="Guests in gold and black gowns lounging on a Gatsby set with crystal chandeliers, balloons and a mirror ball"></figure>
+      <figure class="h2"><img src="img/gatsby-2.jpg" alt="Guest in a black sequin gown and gold headpiece in front of a glitter backdrop"></figure>
+      <figure><img src="img/gatsby-4.jpg" alt="Champagne cart with crystal glassware, silver and gold balloons beneath crystal strands"></figure>
+      <figure><img src="img/gatsby-7.jpg" alt="Guest in black sequins posing with mirror balls"></figure>
+      <figure class="w2"><img src="img/gatsby-3.jpg" alt="Guest in a champagne gown reclining on a black tufted chaise with a glass of champagne"></figure>
+      <figure class="h2"><img src="img/gatsby-5.jpg" alt="Guest in a black beaded dress and feather boa raising a crystal glass"></figure>
+      <figure class="h2"><img src="img/gatsby-6.jpg" alt="Guest at a crystal-topped table in front of the chandelier backdrop"></figure>
+      <figure class="w2 h2"><img src="img/photo-moment.jpg" alt="Photographer capturing a guest in a gold sequin gown beside a black, gold and white balloon column"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="occasions" id="occasions">
+  <div class="occ-img">
+    <img src="img/venue.jpg" alt="Luxury Las Vegas estate entrance lit at night, with palm trees and Strip towers behind" style="object-position:50% 40%">
+    <div class="wrap">
+      <span class="eyebrow">Iconic venues · Unforgettable nights</span>
+      <h2 style="max-width:16ch;margin-top:14px">Every occasion, <em>Vegas-sized</em></h2>
+      <div class="chips">
+        <span>Private celebrations</span><span>Corporate events</span><span>Galas</span><span>Luxury receptions</span><span>Brand activations</span><span>Venue experiences</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="video" id="video">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Video, photos &amp; livestreams</span>
+      <h2>See the KYA KLUB <em>in motion</em></h2>
+    </div>
+    <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/0ryY_qAbuio?rel=0" title="KYA KLUB video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  </div>
+</section>
+
+<section class="quote">
+  <div class="wrap">
+    <blockquote>Every design is tailored to the venue, guest count, theme and <em>desired level of impact</em>.</blockquote>
+  </div>
+</section>
+
+<section class="about-kya" id="about-kya">
+  <div class="wrap about-grid">
+    <figure class="kya-cut"><img src="img/kya-dj.png" alt="DJ KYA in orange sunglasses and crystal headphones mixing at the decks" width="820" height="1218"></figure>
+    <div class="about-copy">
+      <span class="eyebrow">About KYA</span>
+      <h2>The DJ behind <em>the KLUB</em></h2>
+      <p>KYA is an internationally renowned open format DJ and producer, a sonic alchemist weaving beats and igniting dance floors across the world. From the sun-kissed shores of Bali to the dazzling lights of Las Vegas, she has enchanted audiences in Fiji, New Zealand, Thailand, Vanuatu, Singapore, Germany, France, India, the Caribbean, throughout the U.S. and more!</p>
+      <p>Sought after for her ability to craft euphoric musical journeys, KYA has been invited to DJ at five-star resorts, corporate events, private islands, exclusive clubs, shimmering day pools, festivals, and Burning Man.</p>
+      <p>She has performed at high profile events as she DJed the pre-game for the Super Bowl, the NHL Playoffs, and the Formula 1 Grand Prix. As an open-format DJ, KYA is a master of adaptation, effortlessly shaping each set to the pulse of the moment. With her signature sound and magnetic presence, she doesn’t just play music, she crafts immersive experiences, drawing audiences into a hypnotic fusion of sound, movement, and raw, unfiltered energy.</p>
+      <ul class="credits"><li>Super Bowl pre-game</li><li>NHL Playoffs</li><li>Formula 1 Grand Prix</li><li>Burning Man</li></ul>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="video-embed about-video"><iframe src="https://www.youtube-nocookie.com/embed/GU3omYbZaGk?rel=0" title="About KYA" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap grid">
+    <div class="contact-info">
+      <img class="monogram" src="img/logo-ka-lg.png" alt="KYA KLUB rose-gold KA monogram" width="700" height="551">
+      <div class="sec-head" style="margin:0">
+        <span class="eyebrow">Let’s create something unforgettable</span>
+        <h2>Tell us about <em>your night</em></h2>
+        <p class="lede">Share a few details and the KYA KLUB team will follow up with ideas and a custom proposal for your event.</p>
+      </div>
+      <div class="lines">
+        <div><span class="k">Phone</span><span class="v">702-706-7935</span></div>
+        <div><span class="k">Email</span><span class="v">kya@kyaklublv.com</span></div>
+        <div><span class="k">Web</span><span class="v">www.kyaklublv.com</span></div>
+        <div><span class="k">Instagram</span><a class="v" href="https://www.instagram.com/kyaklublv" target="_blank" rel="noopener">@kyaklublv</a></div>
+      </div>
+    </div>
+
+    <form id="inquiry" novalidate>
+      <div class="fgrid">
+        <label for="f-name">Name<input id="f-name" name="name" autocomplete="name" required></label>
+        <label for="f-email">Email<input id="f-email" name="email" type="email" autocomplete="email" required></label>
+        <label for="f-phone">Phone<input id="f-phone" name="phone" type="tel" autocomplete="tel"></label>
+        <label for="f-date">Event date<input id="f-date" name="date" type="date"></label>
+        <label for="f-type">Event type
+          <select id="f-type" name="type">
+            <option>Private celebration</option>
+            <option>Corporate event</option>
+            <option>Gala</option>
+            <option>Luxury reception</option>
+            <option>Brand activation</option>
+            <option>Other</option>
+          </select>
+        </label>
+        <label for="f-guests">Guest count<input id="f-guests" name="guests" type="number" min="1" inputmode="numeric" placeholder="e.g. 150"></label>
+      </div>
+      <fieldset>
+        <legend>I’m interested in</legend>
+        <div class="checks">
+          <label for="c-dj"><input id="c-dj" type="checkbox" name="svc" value="DJ">DJ entertainment</label>
+          <label for="c-perf"><input id="c-perf" type="checkbox" name="svc" value="Performers">Showgirls &amp; performers</label>
+          <label for="c-decor"><input id="c-decor" type="checkbox" name="svc" value="Decor">Design &amp; décor</label>
+          <label for="c-light"><input id="c-light" type="checkbox" name="svc" value="Lighting">Lighting &amp; production</label>
+          <label for="c-chef"><input id="c-chef" type="checkbox" name="svc" value="Chef">Private chef</label>
+          <label for="c-media"><input id="c-media" type="checkbox" name="svc" value="Media">Video, photos &amp; livestreams</label>
+          <label for="c-venue"><input id="c-venue" type="checkbox" name="svc" value="Venue">Private luxury venue</label>
+          <label for="c-full"><input id="c-full" type="checkbox" name="svc" value="Full">Full creative direction</label>
+        </div>
+      </fieldset>
+      <label for="f-msg">Your vision<textarea id="f-msg" name="message" placeholder="Venue, theme, the feeling you want guests to leave with…"></textarea></label>
+      <button class="btn" type="submit">Send inquiry</button>
+      <p class="note" id="form-note">Sending opens your email app with your details filled in. Prefer to talk? Call 702-706-7935.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 KYA KLUB Las Vegas</span>
+    <span>Events · Entertainment · Experiences</span>
+    <a href="https://www.instagram.com/kyaklublv" target="_blank" rel="noopener">Instagram @kyaklublv</a>
+  </div>
+</footer>
+
+
+<script>
+(function(){var nav=document.getElementById('nav'),btn=document.getElementById('menu-btn');
+btn.addEventListener('click',function(){var o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o);btn.textContent=o?'Close':'Menu';});
+nav.querySelectorAll('ul a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');btn.textContent='Menu';});});})();
+document.getElementById('inquiry').addEventListener('submit', function(e){
+  e.preventDefault();
+  var f=this, note=document.getElementById('form-note');
+  var v=function(id){return document.getElementById(id).value.trim();};
+  if(!v('f-name')||!v('f-email')){note.textContent='Please add your name and email so the team can reach you.';return;}
+  var svc=[].slice.call(f.querySelectorAll('input[name=svc]:checked')).map(function(c){return c.parentNode.textContent.trim();}).join(', ');
+  var body='Name: '+v('f-name')+'\nEmail: '+v('f-email')+'\nPhone: '+v('f-phone')+'\nEvent date: '+v('f-date')+'\nEvent type: '+v('f-type')+'\nGuest count: '+v('f-guests')+'\nInterested in: '+(svc||'-')+'\n\nVision:\n'+v('f-msg');
+  window.location.href='mailto:kya@kyaklublv.com?subject='+encodeURIComponent('Event inquiry from '+v('f-name'))+'&body='+encodeURIComponent(body);
+  note.textContent='Your email app should open with your inquiry ready to send. If it doesn’t, email kya@kyaklublv.com or call 702-706-7935.';
+});
+</script>
+</body>
+</html>
