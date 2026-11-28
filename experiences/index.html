@@ -573,7 +573,6 @@ footer a{text-decoration:none;color:var(--rose)}
       </div>
       <div class="lines">
         <div><span class="k">Phone</span><span class="v">702-706-7935</span></div>
-        <div><span class="k">Email</span><span class="v">kya@kyaklublv.com</span></div>
         <div><span class="k">Web</span><span class="v">www.kyaklublv.com</span></div>
         <div><span class="k">Instagram</span><a class="v" href="https://www.instagram.com/kyaklublv" target="_blank" rel="noopener">@kyaklublv</a></div>
         <div><span class="k">All links</span><a class="v" href="https://linktr.ee/keepyouradvantage" target="_blank" rel="noopener">Linktree</a></div>
@@ -615,7 +614,7 @@ footer a{text-decoration:none;color:var(--rose)}
       </fieldset>
       <label for="f-msg">Your vision<textarea id="f-msg" name="message" placeholder="Venue, theme, the feeling you want guests to leave with…"></textarea></label>
       <button class="btn" type="submit">Send inquiry</button>
-      <p class="note" id="form-note">Sending opens your email app with your details filled in. Prefer to talk? Call 702-706-7935.</p>
+      <p class="note" id="form-note">Prefer to talk? Call 702-706-7935.</p>
     </form>
   </div>
 </section>
@@ -641,8 +640,21 @@ document.getElementById('inquiry').addEventListener('submit', function(e){
   if(!v('f-name')||!v('f-email')){note.textContent='Please add your name and email so the team can reach you.';return;}
   var svc=[].slice.call(f.querySelectorAll('input[name=svc]:checked')).map(function(c){return c.parentNode.textContent.trim();}).join(', ');
   var body='Name: '+v('f-name')+'\nEmail: '+v('f-email')+'\nPhone: '+v('f-phone')+'\nEvent date: '+v('f-date')+'\nEvent type: '+v('f-type')+'\nGuest count: '+v('f-guests')+'\nInterested in: '+(svc||'-')+'\n\nVision:\n'+v('f-msg');
-  window.location.href='mailto:kya@kyaklublv.com?subject='+encodeURIComponent('Event inquiry from '+v('f-name'))+'&body='+encodeURIComponent(body);
-  note.textContent='Your email app should open with your inquiry ready to send. If it doesn’t, email kya@kyaklublv.com or call 702-706-7935.';
+  var KEY='';
+  if(KEY){
+    var btn=f.querySelector('button[type=submit],button:not([type])'); if(btn){btn.disabled=true;}
+    note.textContent='Sending…';
+    fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({access_key:KEY,subject:'Event inquiry from '+v('f-name'),from_name:'KYA KLUB website',name:v('f-name'),email:v('f-email'),replyto:v('f-email'),message:body,botcheck:''})})
+      .then(function(r){return r.json();}).then(function(d){
+        if(d&&d.success){f.reset();note.textContent='Thank you! Your inquiry was sent. The KYA KLUB team will be in touch soon.';}
+        else{note.textContent='Sorry, that didn’t go through. Please try again or call 702-706-7935.';}
+      }).catch(function(){note.textContent='Sorry, that didn’t go through. Please try again or call 702-706-7935.';})
+      .then(function(){if(btn){btn.disabled=false;}});
+    return;
+  }
+  var to=['kya','kyaklublv.com'].join(String.fromCharCode(64));
+  window.location.href='mai'+'lto:'+to+'?subject='+encodeURIComponent('Event inquiry from '+v('f-name'))+'&body='+encodeURIComponent(body);
+  note.textContent='Your email app should open with your inquiry ready to send. If it doesn’t, please call 702-706-7935.';
 });
 </script>
 </body>
